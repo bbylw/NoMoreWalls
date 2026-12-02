@@ -23,15 +23,7 @@ proxies:
   sni: speedtest.tinkoff.ru
   tls: false
   type: hysteria2
-- name: 8|🇳🇱NL-🚀@VPNine1
-  password: 00e78e31-8898-4bb9-a772-98338e9721c5
-  port: 443
-  server: 153.52.144.31
-  skip-cert-verify: true
-  sni: netherlands.b240i4.apruxdomain.site
-  tls: false
-  type: hysteria2
-- name: 8|10@oneclickvpnkeys
+- name: 8|🐉10@oneclickvpnkeys
   password: 2394e300-ebf5-11f1-b313-1b16cabe5eff
   port: 8444
   server: 50.7.196.235
@@ -63,17 +55,23 @@ proxies:
   sni: docs.blog-forme.ru
   tls: false
   type: hysteria2
-- name: 8|🇩🇪DE-🚀@VPNine1
-  password: 5fae7807-ade8-487e-94b5-7e4030c26b0f
-  port: 443
-  server: 94.249.225.71
-  skip-cert-verify: true
-  sni: nl2.nuvoryxdata.com
+- name: '8|@VPsave #1'
+  password: 58cdc3b0-6ea8-4995-9329-6b93919b6d7d
+  port: 8450
+  server: 136.234.38.2
+  sni: edge-ru3.dataload-cdn.ru
+  tls: false
+  type: hysteria2
+- name: '8|@VPsave #2'
+  password: 58cdc3b0-6ea8-4995-9329-6b93919b6d7d
+  port: 8451
+  server: 136.234.38.2
+  sni: edge-ru3.dataload-cdn.ru
   tls: false
   type: hysteria2
 - alpn:
   - h3
-  name: '8|@VPsave #1'
+  name: '8|@VPsave #3'
   password: 5fae7807-ade8-487e-94b5-7e4030c26b0f
   port: 443
   server: 94.249.225.71
@@ -96,6 +94,16 @@ proxies:
   server: 167.179.34.13
   skip-cert-verify: true
   sni: gorbachev-th.kvnfreetest.uk
+  tls: false
+  type: hysteria2
+- name: 8|@EXPRESSVPN_420
+  obfs: salamander
+  obfs-password: ovhugc2itg9w5jyx
+  password: 71rv8razg7dylovi
+  port: 30000
+  server: 128.140.7.223
+  skip-cert-verify: false
+  sni: dash.mahdighofran.xyz
   tls: false
   type: hysteria2
 - alpn:
@@ -136,11 +144,12 @@ proxies:
   sni: szqbx-ru-77dc.my-fade.cloud
   tls: false
   type: hysteria2
-- name: 8|📲67@oneclickvpnkeys
-  password: 8d70435f-55c2-4ca6-90ad-f107073575a8
-  port: 10545
-  server: 192.142.55.228
-  sni: res.d3x7.biz
+- name: 8|99@oneclickvpnkeys
+  password: 8JyKbwVKjhMSF8b1WjuIpImoXKUCfn6
+  port: 443
+  server: 23.94.78.254
+  skip-cert-verify: true
+  sni: dl2.yuanshicheng.com
   tls: false
   type: hysteria2
 - name: '8|@OutlineReleasedKey #4'
@@ -164,7 +173,7 @@ proxies:
   sni: mother-earth.fyi
   tls: false
   type: hysteria2
-- name: '8|@VPsave #2'
+- name: 8|📲61@oneclickvpnkeys
   password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
   port: 13337
   server: 128.254.186.222
@@ -201,6 +210,16 @@ proxies:
   sni: 127.0.0.1
   tls: false
   type: hysteria2
+- alpn:
+  - h3
+  name: '8|@OutlineReleasedKey #6'
+  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
+  port: 13337
+  server: uk-tube-01.stre4m.net
+  skip-cert-verify: true
+  sni: mother-earth.fyi
+  tls: false
+  type: hysteria2
 - name: 8|kurdconfig
   obfs: salamander
   obfs-password: 5wnhum8v8a5f8m9z
@@ -211,14 +230,14 @@ proxies:
   sni: donige.grandserver8.ir
   tls: false
   type: hysteria2
-- name: '8|@OutlineReleasedKey #6'
+- name: '8|@OutlineReleasedKey #7'
   password: Cqx5aT9Zux
   port: 54706
   server: 185.200.199.179
   skip-cert-verify: true
   tls: false
   type: hysteria2
-- name: 8|11@oneclickvpnkeys
+- name: 8|🐉11@oneclickvpnkeys
   obfs: salamander
   obfs-password: HysteriaHowdy
   password: HowdyHysteria2023w0W
@@ -246,14 +265,6 @@ proxies:
   server: 179.61.132.96
   skip-cert-verify: true
   sni: 179.61.132.96
-  tls: false
-  type: hysteria2
-- name: '8|@V2rayNPVTConfig #2'
-  password: Oz_Kx9342gefwJ89x3_M9z32kzf9KJq003_s
-  port: 8443
-  server: 205.237.109.163
-  skip-cert-verify: true
-  sni: hopp-netherland-new.dynuddns.net
   tls: false
   type: hysteria2
 - name: 8|Telegram@vpnjey
@@ -316,14 +327,7 @@ proxies:
   sni: de2.jey.cc.cd
   tls: false
   type: hysteria2
-- name: '8|@V2rayNPVTConfig #4'
-  password: YutbgyXL1mGaSlBXDoEucWvYbrDCINgUcQ6R6_At5Pjr2xCc
-  port: 443
-  server: 45.192.12.93
-  skip-cert-verify: true
-  tls: false
-  type: hysteria2
-- name: '8|@OutlineReleasedKey #7'
+- name: '8|@OutlineReleasedKey #8'
   password: a35c508f-4d5d-4531-842e-6e9d43c762c0
   port: 4444
   server: 179.254.191.251
@@ -350,6 +354,13 @@ proxies:
   sni: api.kermanshahi.org
   tls: false
   type: hysteria2
+- name: 8|🐉96@oneclickvpnkeys
+  password: d088405a-7e24-48c7-851d-5a4b48aa9e2e
+  port: 34473
+  server: asb.arlozhang.qzz.io
+  sni: asb.arlozhang.qzz.io
+  tls: false
+  type: hysteria2
 - alpn:
   - h3
   name: 8|@MigMigVPNSHOP
@@ -364,7 +375,7 @@ proxies:
   type: hysteria2
 - alpn:
   - h3
-  name: '8|@OutlineReleasedKey #8'
+  name: '8|@OutlineReleasedKey #9'
   password: lvu_3390f238bef4e3058ac47c87473755cf_07cd5acf7265adf5c1210040ca46facf
   port: 443
   server: n42.neproxy.net
@@ -372,14 +383,7 @@ proxies:
   sni: n34.neproxy.net
   tls: false
   type: hysteria2
-- name: 8|📲65@oneclickvpnkeys
-  password: lvu_91e903b6c2218d583b288fadecef3df3_8cdf83566204d7af21171f575ab2820a
-  port: 443
-  server: 45.88.12.202
-  sni: n55.neproxy.net
-  tls: false
-  type: hysteria2
-- name: 8|📲66@oneclickvpnkeys
+- name: '8|@VPsave #4'
   password: lvu_91e903b6c2218d583b288fadecef3df3_8cdf83566204d7af21171f575ab2820a
   port: 443
   server: n55.neproxy.net
@@ -394,13 +398,6 @@ proxies:
   server: 130.49.161.70
   skip-cert-verify: false
   sni: hy2.aspidnet.xyz
-  tls: false
-  type: hysteria2
-- name: '8|@V2rayNPVTConfig #6'
-  password: s0_sdK93x9wer_D02Lz9cvK3_Sa014Oakl_C2z
-  port: 8443
-  server: 46.229.243.137
-  sni: grape-turbo-fr.roxa.org
   tls: false
   type: hysteria2
 - name: '8|Telegram@vpnjey #6'
