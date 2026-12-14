@@ -1,5 +1,5 @@
 proxies:
-- name: 14|日本|@ripaojiedian
+- name: 13,14|日本|@ripaojiedian
   network: tcp
   password: fad9c91a-2f3e-4c44-aa99-d46d695575f0
   port: 27160
@@ -7,3 +7,4 @@ proxies:
   skip-cert-verify: true
   sni: www.biliimg.com
   type: trojan
+  udp: true
