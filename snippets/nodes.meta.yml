@@ -9,21 +9,6 @@ proxies:
   sni: hhhhh.apruxdomain.lol
   tls: false
   type: hysteria2
-- name: 8|@VPsave
-  password: 0b396097d052915ef304b40d2bda6a2d
-  port: 8443
-  server: 179.254.94.184
-  skip-cert-verify: true
-  tls: false
-  type: hysteria2
-- name: 8|97@oneclickvpnkeys
-  password: 0xJ5rAQVkpnQxcwec26DWh
-  port: 443
-  server: 188.225.39.176
-  skip-cert-verify: true
-  sni: www.godotengine.org
-  tls: false
-  type: hysteria2
 - name: 8|@B2Hub
   obfs: salamander
   obfs-password: 03746726cde807abcdd8a9ec7865afab
@@ -49,7 +34,7 @@ proxies:
   sni: hys25.aidating.am
   tls: false
   type: hysteria2
-- name: '8|@VPsave #1'
+- name: 8|@VPsave
   password: 4afd4e1b1b0edd429b10d800a1cf64a7
   port: 8443
   server: 47.89.232.46
@@ -108,13 +93,6 @@ proxies:
   sni: jp.fuxe-source.top
   tls: false
   type: hysteria2
-- name: '8|@OutlineReleasedKey #2'
-  password: KeEPe6sQMHPMhcquOfu2x0nDArSinU2N
-  port: 443
-  server: 31.76.21.209
-  sni: pine60.gazette.help
-  tls: false
-  type: hysteria2
 - name: 8|+@Azarakhsh_Proxy+
   obfs: salamander
   obfs-password: KevinZakarian
@@ -165,7 +143,7 @@ proxies:
   sni: de2.jey.cc.cd
   tls: false
   type: hysteria2
-- name: '8|@OutlineReleasedKey #3'
+- name: '8|@OutlineReleasedKey #2'
   password: ZdckBHkteo9SFxcbcz7dVPw1
   port: 34433
   server: sync.lvregina.top
@@ -200,14 +178,14 @@ proxies:
   sni: api.willowferry.top
   tls: false
   type: hysteria2
-- name: '8|@OutlineReleasedKey #4'
+- name: '8|@OutlineReleasedKey #3'
   password: cf4bb54a-7b88-4edf-962b-8068c7ecfffa
   port: 443
   server: 217.60.94.247
   sni: dc1.evilnet.lat
   tls: false
   type: hysteria2
-- name: '8|@OutlineReleasedKey #5'
+- name: '8|@OutlineReleasedKey #4'
   password: cf4bb54a-7b88-4edf-962b-8068c7ecfffa
   port: 443
   server: 31.58.118.183
@@ -215,10 +193,17 @@ proxies:
   sni: dc1.evilnet.lat
   tls: false
   type: hysteria2
-- name: '8|@OutlineReleasedKey #6'
+- name: '8|@OutlineReleasedKey #5'
   password: cf4bb54a-7b88-4edf-962b-8068c7ecfffa
   port: 443
   server: dc1.evilnet.lat
+  tls: false
+  type: hysteria2
+- name: '8|@OutlineReleasedKey #6'
+  password: d4ca9415f0eac7897472e1e5b86d2e96
+  port: 443
+  server: promo.betust.net
+  skip-cert-verify: true
   tls: false
   type: hysteria2
 - name: '8|@OutlineReleasedKey #7'
@@ -226,17 +211,10 @@ proxies:
   port: 443
   server: promo.betust.net
   skip-cert-verify: true
-  tls: false
-  type: hysteria2
-- name: '8|@OutlineReleasedKey #8'
-  password: d4ca9415f0eac7897472e1e5b86d2e96
-  port: 443
-  server: promo.betust.net
-  skip-cert-verify: true
   sni: promo.betust.net
   tls: false
   type: hysteria2
-- name: '8|@OutlineReleasedKey #9'
+- name: '8|@OutlineReleasedKey #8'
   password: ff7af332-575f-4078-b4cc-0c6945a90fa6
   port: 443
   server: 66.90.116.144
