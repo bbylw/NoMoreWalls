@@ -1,4 +1,14 @@
 proxies:
+- name: 7|🇺🇸2@exclavevpn
+  obfs: salamander
+  obfs-password: f8ceea3b22c936043d4e
+  password: 9180a5d0c6d210deafd3
+  port: 8444
+  server: 198.44.19.125
+  skip-cert-verify: true
+  sni: 198-44-19-125.sslip.io
+  tls: false
+  type: hysteria2
 - name: 8|@OutlineReleasedKey
   password: 04920673-035c-410d-94e4-5b1469d3fb6f
   port: 42848
@@ -11,6 +21,13 @@ proxies:
   port: 42848
   server: 91.211.27.231
   skip-cert-verify: true
+  tls: false
+  type: hysteria2
+- name: 8|45@oneclickvpnkeys
+  password: 2fdf0aa3-2133-471b-a20e-c1abcf3fee74
+  port: 24446
+  server: 31.76.19.245
+  sni: zerovpnn.duckdns.org
   tls: false
   type: hysteria2
 - alpn:
@@ -53,6 +70,14 @@ proxies:
   server: 128.140.7.223
   skip-cert-verify: false
   sni: dash.mahdighofran.xyz
+  tls: false
+  type: hysteria2
+- name: 8|SG-@VPNine1
+  password: 7e68e32f-8015-4f37-9082-70e8b0b58043
+  port: 443
+  server: 54.254.185.207
+  skip-cert-verify: true
+  sni: www.bing.com
   tls: false
   type: hysteria2
 - name: 8|+@Azarakhsh_Proxy+
@@ -135,6 +160,14 @@ proxies:
   port: 443
   server: cn2-1.biuioi.eu.org
   sni: cn2-1.biuioi.eu.org
+  tls: false
+  type: hysteria2
+- name: 8|🇸US-🚀@VPNine1
+  password: e3690fe734c0c35f9a54c7c4
+  port: 443
+  server: 35.212.223.123
+  skip-cert-verify: true
+  sni: www.bing.com
   tls: false
   type: hysteria2
 - name: '8|@confiig_hub #1'
